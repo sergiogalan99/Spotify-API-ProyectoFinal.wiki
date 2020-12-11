@@ -2,4 +2,5 @@ Proyecto final basado en la API de Spotify junto con el control de usuarios por 
 
 Enlace subido a la red: https://finalproyectodegrado-3c689.web.app
 
-Para obtener el token: https://developer.spotify.com/console/get-several-albums/ (Te creas una cuenta o la propia de Spotify que utilices)
+Para obtener el token: https://developer.spotify.com/console/get-several-albums/ 
+(Te creas una cuenta o la propia de Spotify que utilices)
