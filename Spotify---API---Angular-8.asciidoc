@@ -1,0 +1,1 @@
+Proyecto final basado en la API de Spotify junto con el control de usuarios por parte de Firebase.
