@@ -4,3 +4,5 @@ Enlace subido a la red: https://finalproyectodegrado-3c689.web.app
 
 Para obtener el token: https://developer.spotify.com/console/get-several-albums/ 
 (Te creas una cuenta o la propia de Spotify que utilices)
+
+Documentación del proyecto: https://drive.google.com/file/d/1cfsdWw_XGQfdg6yLv8LiRs0O-_z-nJa3/view?usp=sharing
